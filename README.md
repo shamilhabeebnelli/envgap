@@ -4,7 +4,7 @@
 
 A small Go command that compares a `.env.example` file with an actual `.env` file and reports **key names and line numbers only**. Values are never printed, so the output is safe to paste into a ticket or CI log.
 
-Free, MIT, standard library only, no network access, read-only.
+Free, Fork-and-Use License (permission required to modify), standard library only, no network access, read-only.
 
 ```
 $ envgap env.example env.actual
@@ -65,4 +65,4 @@ go vet ./...
 go test ./...
 ```
 
-MIT licensed. See `LICENSE`.
+Fork-and-Use License (permission required to modify). See `LICENSE`.
